@@ -1,6 +1,7 @@
 node_modules
 .next
 .env*.local
+.env.oreg.local
 .tmp-tests
 .tmp-audit
 data/
@@ -19,7 +20,11 @@ backend/assets/*
 /.tmp-chrome-download-profile*/
 /.tmp-download-*.mjs
 coding-agent/.env
+.env.oreg.example
 
 # Local generated output and temporary files
 /output/
+/outputs/
 /tmp/
+/portfolio-assets/
+/scripts/
